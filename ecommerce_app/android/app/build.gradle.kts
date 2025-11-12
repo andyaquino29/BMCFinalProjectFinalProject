@@ -12,7 +12,7 @@ android {
     namespace = "com.example.ecommerce_app"
     compileSdk = flutter.compileSdkVersion
 
-    // ✅ FIXED: Set the correct NDK version manually
+    // ✅ Manually set the NDK version if required
     ndkVersion = "27.0.12077973"
 
     compileOptions {
@@ -26,8 +26,11 @@ android {
 
     defaultConfig {
         applicationId = "com.example.ecommerce_app"
-        minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
+
+        // ✅ Set minSdk manually to meet Firebase requirements
+        minSdk = 23
+        targetSdk = 33
+
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }

@@ -9,7 +9,7 @@ import 'package:google_fonts/google_fonts.dart';
 
 // --- APP COLOR PALETTE ---
 const Color kRichBlack = Color(0xFF1D1F24); // Dark black
-const Color kBrown = Color(0xFF8B5E3C);     // Main coffee brown
+const Color kGreenLight = Color(0xFF90EE90);  // Light green
 const Color kLightBrown = Color(0xFFD2B48C); // Lighter tan/beige
 const Color kOffWhite = Color(0xFFF8F4F0);  // Warm off-white background
 
@@ -46,11 +46,11 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: kBrown,
+          seedColor: kGreenLight,
           brightness: Brightness.light,
-          primary: kBrown,
-          onPrimary: Colors.white,
-          secondary: kLightBrown,
+          primary: kGreenLight,
+          onPrimary: Colors.greenAccent,
+          secondary: Colors.greenAccent,
           background: kOffWhite,
         ),
 
@@ -65,7 +65,7 @@ class MyApp extends StatelessWidget {
         // Global ElevatedButton style
         elevatedButtonTheme: ElevatedButtonThemeData(
           style: ElevatedButton.styleFrom(
-            backgroundColor: kBrown,
+            backgroundColor: kGreenLight,
             foregroundColor: Colors.white,
             padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 24),
             shape: RoundedRectangleBorder(
@@ -80,10 +80,10 @@ class MyApp extends StatelessWidget {
             borderRadius: BorderRadius.circular(12),
             borderSide: BorderSide(color: Colors.grey[400]!),
           ),
-          labelStyle: TextStyle(color: kBrown.withOpacity(0.8)),
+          labelStyle: TextStyle(color: kGreenLight.withOpacity(0.8)),
           focusedBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),
-            borderSide: const BorderSide(color: kBrown, width: 2.0),
+            borderSide: const BorderSide(color: kGreenLight, width: 2.0),
           ),
         ),
 
